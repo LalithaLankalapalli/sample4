@@ -1,0 +1,13 @@
+router
+ip address on interface
+shutdown or no shutdown
+change hostname
+static route
+default route
+SWITCH
+hostname change
+create Vlan
+assign port to vlan
+configure trunkport
+configure accessport
+configure speed and duplex settings on interface
